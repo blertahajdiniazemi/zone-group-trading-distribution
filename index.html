@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zone Trading &amp; Distribution — Furnizim, tregti dhe distribuim</title>
+<meta name="description" content="Zone Trading &amp; Distribution — tregti me shumicë dhe pakicë: elektronikë, pajisje telekomunikuese, kompjuterë dhe pajisje IT, pajisje industriale e teknike, me distribuim dhe logjistikë të organizuar. Kërkoni ofertë ose dërgoni listën e pajisjeve.">
+<meta name="theme-color" content="#0C1118">
+<link rel="canonical" href="https://trading-distribution.zonegroup-ks.com/">
+<meta property="og:title" content="Zone Trading &amp; Distribution">
+<meta property="og:description" content="Furnizim që e mban biznesin në lëvizje. Tregti me shumicë dhe pakicë, distribuim dhe logjistikë.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trading-distribution.zonegroup-ks.com/">
+<meta property="og:locale" content="sq_AL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+
+<!-- ============================================================
+     Ambient field. A survey grid with three slow masses drifting
+     right through it — the flow rule, applied to the background.
+     ============================================================ -->
+<div class="field" aria-hidden="true">
+  <span class="field__grid"></span>
+  <span class="field__rules"></span>
+  <span class="field__mass field__mass--a"></span>
+  <span class="field__mass field__mass--b"></span>
+  <span class="field__mass field__mass--c"></span>
+  <span class="field__grain"></span>
+</div>
+
+<div class="wake" id="wake" aria-hidden="true"></div>
+
+<!-- ============================================================
+     Signature: the route rail. A consignment tracker for the page.
+     Stations are sections; the marker is where you are.
+     ============================================================ -->
+<div class="rail" aria-hidden="true">
+  <span class="rail__readout">
+    <span class="rail__stage" id="railStage">Ballina</span>
+    <span class="rail__pct" id="railPct">00</span>
+  </span>
+  <span class="rail__track">
+    <span class="rail__fill" id="railFill"></span>
+    <span class="rail__marker" id="railMarker"></span>
+  </span>
+</div>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="wordmark" href="#top">
+      ZONE<span class="wordmark__node" aria-hidden="true"></span><span class="wordmark__sub">TRADING &amp; DISTRIBUTION</span>
+    </a>
+
+    <nav class="topnav" aria-label="Navigimi kryesor">
+      <a class="topnav__link" href="#kategorite">Kategoritë</a>
+      <a class="topnav__link" href="#biznese">Biznese</a>
+      <a class="topnav__link" href="#tregtia">Tregtia</a>
+      <a class="topnav__link" href="#procesi">Procesi</a>
+      <a class="topnav__link" href="#logjistika">Distribuim</a>
+      <a class="topnav__link" href="#projekte">Projekte</a>
+    </nav>
+
+    <a class="topbar__phone" href="tel:CALL_PHONE_DIGITS" id="topbarPhone">—</a>
+    <a class="topbar__cta" href="#oferta">Kërko ofertë</a>
+  </div>
+</header>
+
+<!-- ================================================================
+     HERO
+     ================================================================ -->
+<section class="hero" id="top" data-station="Ballina">
+  <div class="hero__inner">
+    <div class="hero__col">
+      <p class="eyebrow surface" data-delay="0">Tregti · Furnizim · Distribuim</p>
+
+      <h1 class="hero__title surface" data-delay="1">
+        <span class="hero__line">Furnizim që e mban</span>
+        <span class="hero__line hero__line--flow">biznesin në lëvizje.</span>
+      </h1>
+
+      <p class="hero__lede surface" data-delay="2">
+        Tregti me shumicë dhe pakicë: elektronikë, pajisje telekomunikuese,
+        kompjuterë dhe pajisje IT, pajisje industriale e teknike — të mbështetura
+        nga distribuimi dhe logjistika e organizuar.
+      </p>
+
+      <div class="hero__actions surface" data-delay="3">
+        <a class="btn btn--primary" href="#oferta">
+          <span class="btn__sweep" aria-hidden="true"></span>
+          Kërko ofertë
+        </a>
+        <a class="btn btn--secondary" href="#kategorite">
+          <span class="btn__sweep" aria-hidden="true"></span>
+          Shiko kategoritë
+        </a>
+      </div>
+
+      <dl class="hero__facts surface" data-delay="4">
+        <div class="fact"><dt>Kategori kryesore</dt><dd id="heroCount">—</dd></div>
+        <div class="fact"><dt>Modeli i punës</dt><dd>Shumicë &amp; pakicë</dd></div>
+        <div class="fact"><dt>Baza</dt><dd id="heroCity">—</dd></div>
+      </dl>
+    </div>
+
+    <!-- The company's whole job in one diagram: goods moving right,
+         from supplier to customer, with us in the middle. -->
+    <figure class="chain surface" data-delay="2">
+      <figcaption class="chain__label">Rrjedha e furnizimit</figcaption>
+
+      <svg class="chain__svg" viewBox="0 0 340 96" role="img"
+           aria-label="Rrjedha: furnitori, distribuimi, logjistika, klienti">
+        <defs>
+          <linearGradient id="chainFlow" gradientUnits="userSpaceOnUse"
+                          x1="40" y1="40" x2="268" y2="40">
+            <stop offset="0%" stop-color="var(--primary)"/>
+            <stop offset="100%" stop-color="var(--secondary)"/>
+          </linearGradient>
+        </defs>
+
+        <path class="chain__wire" d="M40 40 H268"/>
+        <path class="chain__live" d="M40 40 H268"/>
+
+        <g>
+          <circle class="chain__node" cx="40"  cy="40" r="11"/>
+          <circle class="chain__core" cx="40"  cy="40" r="3.5"/>
+          <circle class="chain__node" cx="116" cy="40" r="11"/>
+          <circle class="chain__core" cx="116" cy="40" r="3.5"/>
+          <circle class="chain__node" cx="192" cy="40" r="11"/>
+          <circle class="chain__core" cx="192" cy="40" r="3.5"/>
+          <circle class="chain__node chain__node--end" cx="268" cy="40" r="11"/>
+          <circle class="chain__core chain__core--end" cx="268" cy="40" r="3.5"/>
+        </g>
+
+        <rect class="chain__packet" x="36" y="36" width="8" height="8"/>
+
+        <g class="chain__text" text-anchor="middle">
+          <text x="40"  y="72">Furnitor</text>
+          <text x="116" y="72">Distribuim</text>
+          <text x="192" y="72">Logjistikë</text>
+          <text x="268" y="72">Klient</text>
+        </g>
+      </svg>
+
+      <div class="chain__meta">
+        <span>Një pikë kontakti</span>
+        <span><b>Nga kërkesa te dorëzimi</b></span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<div class="transit" aria-hidden="true">
+  <span class="transit__rule"></span>
+  <span class="transit__packet"></span>
+  <span class="transit__packet"></span>
+  <span class="transit__packet"></span>
+</div>
+
+<!-- ================================================================
+     KATEGORITË
+     ================================================================ -->
+<section class="section section--tight-bottom" id="kategorite" data-station="Kategoritë">
+  <div class="section__inner">
+    <div class="section__head surface">
+      <p class="eyebrow">Kategoritë tona</p>
+      <h2 class="section__title">Disa kategori, një furnitor i vetëm.</h2>
+      <p class="section__lede">
+        Tetë kategori kryesore që mbulojnë teknologjinë, industrinë dhe furnizimin.
+        Hapni një kategori për të parë çfarë përfshin, ose kërkoni ofertë drejtpërdrejt për të.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="filterbar">
+  <div class="filterbar__inner">
+    <div class="filterbar__buttons" role="group" aria-label="Filtro kategoritë">
+      <button class="filter is-active" data-filter="all" type="button"><span>Të gjitha</span></button>
+      <button class="filter" data-filter="Teknologji" type="button"><span>Teknologji</span></button>
+      <button class="filter" data-filter="Industri" type="button"><span>Industri</span></button>
+      <button class="filter" data-filter="Furnizim" type="button"><span>Furnizim</span></button>
+    </div>
+    <span class="filterbar__count" id="filterCount"></span>
+  </div>
+</div>
+
+<div class="section section--tight-top">
+  <div class="section__inner">
+    <div class="cards" id="cardGrid">
+      <!-- Kartelat gjenerohen nga content.js -->
+    </div>
+  </div>
+</div>
+
+<div class="transit" aria-hidden="true">
+  <span class="transit__rule"></span>
+  <span class="transit__packet"></span>
+  <span class="transit__packet"></span>
+  <span class="transit__packet"></span>
+</div>
+
+<!-- ================================================================
+     PËR BIZNESE DHE PROJEKTE
+     ================================================================ -->
+<section class="section" id="biznese" data-station="Për biznese">
+  <div class="section__inner">
+    <div class="split">
+      <div class="surface">
+        <p class="eyebrow">Për biznese dhe projekte</p>
+        <h2 class="section__title">Nga një pajisje deri te furnizimi i plotë i projektit.</h2>
+        <p class="section__lede u-mb-lede">
+          Furnizim i organizuar për biznesin tuaj. Punojmë me një listë, një ofertë dhe një
+          person kontakti — pa pasur nevojë të merreni me disa furnitorë njëkohësisht për
+          kategori të ndryshme.
+        </p>
+        <div class="chips">
+          <span class="chip">Zyra</span>
+          <span class="chip">Kompani</span>
+          <span class="chip">Hotele</span>
+          <span class="chip">Restorante</span>
+          <span class="chip">Fabrika</span>
+          <span class="chip">Institucione</span>
+          <span class="chip">Shkolla</span>
+          <span class="chip">Projekte ndërtimi</span>
+          <span class="chip">Objekte komerciale</span>
+          <span class="chip">Kontraktorë</span>
+          <span class="chip">Integratorë teknikë</span>
+        </div>
+      </div>
+
+      <div class="panelcard surface" data-delay="2">
+        <h3 class="panelcard__title">Si punojmë me biznese</h3>
+        <p class="panelcard__note">Shërbimet që kërkohen më shpesh nga klientët afaristë.</p>
+        <ul class="marks">
+          <li>Oferta për sasi</li>
+          <li>Furnizim sipas listës suaj</li>
+          <li>Porosi periodike</li>
+          <li>Furnizim projekti</li>
+          <li>Koordinim të dërgesave</li>
+          <li>Mbështetje para dhe pas shitjes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     TREGTI ME SHUMICË & PAKICË
+     ================================================================ -->
+<section class="section section--surface" id="tregtia" data-station="Shumicë &amp; pakicë">
+  <div class="section__inner">
+    <div class="section__head surface">
+      <p class="eyebrow">Tregti me shumicë &amp; pakicë</p>
+      <h2 class="section__title">Dy mënyra pune, i njëjti standard.</h2>
+      <p class="section__lede">
+        Punojmë me sasi të mëdha për biznese, partnerë dhe projekte, dhe me porosi
+        individuale për klientë që kërkojnë pajisje të përzgjedhura.
+      </p>
+    </div>
+
+    <div class="duo">
+      <div class="duo__panel surface" data-delay="1">
+        <p class="duo__kicker">Me shumicë</p>
+        <h3 class="duo__title">Për biznese, partnerë dhe projekte</h3>
+        <p class="duo__note">
+          Sasi më të mëdha, kushte të dakorduara dhe furnizim që përsëritet
+          pa pasur nevojë të kërkohet çdo herë nga fillimi.
+        </p>
+        <ul class="marks">
+          <li>Oferta sipas sasisë</li>
+          <li>Furnizim i vazhdueshëm</li>
+          <li>Partneritete dhe resellerë</li>
+          <li>Porosi projektesh</li>
+          <li>Menaxhim dhe koordinim i porosive</li>
+        </ul>
+        <p class="u-mt-cta">
+          <a class="btn btn--primary" href="#oferta" data-preselect="Furnizim me shumicë">
+            <span class="btn__sweep" aria-hidden="true"></span>
+            Kërko ofertë për shumicë
+          </a>
+        </p>
+      </div>
+
+      <div class="duo__panel duo__panel--retail surface" data-delay="2">
+        <p class="duo__kicker">Me pakicë</p>
+        <h3 class="duo__title">Për klientë individualë</h3>
+        <p class="duo__note">
+          Pajisje të përzgjedhura mund të blihen edhe në sasi të vogla, me këshillim
+          para blerjes dhe mbështetje pas saj.
+        </p>
+        <ul class="marks marks--gold">
+          <li>Pajisje të përzgjedhura</li>
+          <li>Këshillim para blerjes</li>
+          <li>Porosi individuale</li>
+          <li>Mbështetje pas shitjes</li>
+        </ul>
+        <p class="u-mt-cta">
+          <a class="btn btn--secondary" href="#oferta">
+            <span class="btn__sweep" aria-hidden="true"></span>
+            Na kontakto për porosi
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     NGA POROSIA TE DORËZIMI
+     ================================================================ -->
+<section class="section" id="procesi" data-station="Procesi">
+  <div class="section__inner">
+    <div class="section__head surface">
+      <p class="eyebrow">Nga porosia te dorëzimi</p>
+      <h2 class="section__title">Një proces i qartë, nga kërkesa deri te dorëzimi.</h2>
+      <p class="section__lede">
+        Çdo furnizim kalon nëpër të njëjtat hapa, që ju ta dini gjithmonë ku
+        ndodhet porosia juaj.
+      </p>
+    </div>
+
+    <div class="process" id="process">
+      <span class="process__track" aria-hidden="true"></span>
+      <ol class="process__steps" id="processSteps">
+        <!-- Hapat gjenerohen nga content.js -->
+      </ol>
+    </div>
+  </div>
+</section>
+
+<div class="transit" aria-hidden="true">
+  <span class="transit__rule"></span>
+  <span class="transit__packet"></span>
+  <span class="transit__packet"></span>
+  <span class="transit__packet"></span>
+</div>
+
+<!-- ================================================================
+     DISTRIBUIM & LOGJISTIKË
+     ================================================================ -->
+<section class="section" id="logjistika" data-station="Distribuim">
+  <div class="section__inner">
+    <div class="section__head section__head--wide surface">
+      <p class="eyebrow">Distribuim &amp; logjistikë</p>
+      <h2 class="section__title">Nga furnitori te klienti, në mënyrë të organizuar.</h2>
+      <p class="section__lede">
+        Distribuimi nuk është vetëm transport. Është pranim, organizim, përgatitje
+        dhe koordinim — pjesa e punës që e bën furnizimin të parashikueshëm.
+      </p>
+    </div>
+
+    <div class="feature">
+      <div class="surface">
+        <h3 class="subhead">Çfarë përfshin distribuimi</h3>
+        <ul class="marks">
+          <li>Pranim të mallrave</li>
+          <li>Organizim dhe evidentim</li>
+          <li>Magazinim sipas nevojës</li>
+          <li>Përgatitje të porosive</li>
+          <li>Kontroll para dërgesës</li>
+          <li>Furnizim në lokacione të ndryshme</li>
+        </ul>
+
+        <dl class="feature__grid">
+          <div class="feature__cell"><dt>Organizim</dt><dd>Porosi të përgatitura sipas listës</dd></div>
+          <div class="feature__cell"><dt>Gjurmueshmëri</dt><dd>Statusi i porosisë në çdo hap</dd></div>
+          <div class="feature__cell"><dt>Koordinim</dt><dd>Një kontakt për tërë furnizimin</dd></div>
+          <div class="feature__cell"><dt>Saktësi</dt><dd>Kontroll para paketimit</dd></div>
+        </dl>
+      </div>
+
+      <figure class="feature__art surface" data-delay="2">
+        <img src="images/distribuim.svg" width="800" height="600" alt="Organizim i mallrave në rafte dhe rrugë distribuimi" loading="lazy">
+      </figure>
+    </div>
+
+    <div class="feature feature--flip u-mt-block">
+      <div class="surface">
+        <p class="eyebrow">Logjistikë</p>
+        <h3 class="section__title section__title--sm">Furnizim i duhur, në vendin e duhur.</h3>
+        <p class="section__lede u-mb-lede">
+          Dërgesat planifikohen bashkë me ju: çfarë shkon ku, kur dhe në sa pjesë.
+          Për projekte me faza, furnizimi ndahet sipas ecurisë së punimeve.
+        </p>
+        <ul class="marks marks--gold">
+          <li>Dërgesa të planifikuara</li>
+          <li>Koordinim me ekipin tuaj në terren</li>
+          <li>Furnizim në disa lokacione</li>
+          <li>Dërgesa me volum të madh</li>
+          <li>Logjistikë për projekte</li>
+        </ul>
+      </div>
+
+      <figure class="feature__art surface" data-delay="2">
+        <img src="images/logjistika.svg" width="800" height="600" alt="Rrugë logjistike me stacione, nga depoja te objekti i klientit" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     FURNIZIM PËR PROJEKTE
+     ================================================================ -->
+<section class="section section--surface" id="projekte" data-station="Projekte">
+  <div class="section__inner">
+    <div class="section__head section__head--wide surface">
+      <p class="eyebrow">Furnizim për projekte</p>
+      <h2 class="section__title">Një partner për furnizimin e gjithë projektit.</h2>
+      <p class="section__lede">
+        Kur një projekt kërkon pajisje nga disa kategori njëkohësisht, koordinimi merr
+        më shumë kohë se vetë blerja. Ne e marrim atë pjesë përsipër.
+      </p>
+    </div>
+
+    <div class="feature u-mb-block">
+      <div class="surface">
+        <h3 class="subhead">Çfarë mund të furnizohet</h3>
+        <ul class="marks">
+          <li>Pajisje IT dhe kompjuterike</li>
+          <li>Pajisje telekomunikuese</li>
+          <li>Pajisje rrjeti</li>
+          <li>Elektronikë dhe pajisje teknike</li>
+          <li>Komponentë dhe aksesorë</li>
+          <li>Pajisje industriale</li>
+          <li>Materiale sipas specifikimit</li>
+        </ul>
+        <div class="chips u-mt-chips">
+          <span class="chip">Kontraktorë</span>
+          <span class="chip">Integratorë</span>
+          <span class="chip">Inxhinierë</span>
+          <span class="chip">Kompani ndërtimore</span>
+          <span class="chip">Investitorë</span>
+          <span class="chip">Institucione</span>
+        </div>
+      </div>
+
+      <figure class="feature__art surface" data-delay="2">
+        <img src="images/projekte.svg" width="800" height="600" alt="Specifikim teknik, listë pajisjesh dhe përgatitje e furnizimit për projekt" loading="lazy">
+      </figure>
+    </div>
+
+    <p class="field-label surface">Rrjedha e furnizimit të një projekti</p>
+    <div class="flowstrip surface" data-delay="1" id="projectFlow">
+      <!-- Gjenerohet nga content.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SOURCING
+     ================================================================ -->
+<section class="section" id="sourcing" data-station="Sourcing">
+  <div class="section__inner">
+    <div class="section__head surface">
+      <p class="eyebrow">Sourcing dhe porosi speciale</p>
+      <h2 class="section__title">Nuk e gjeni produktin? Ne e kërkojmë për ju.</h2>
+      <p class="section__lede">
+        Jo çdo gjë mbahet në gjendje të rregullt. Për pajisje specifike ose porosi
+        speciale, punojmë sipas specifikimit tuaj dhe kthehemi me ofertë.
+      </p>
+    </div>
+
+    <div class="flowstrip surface" data-delay="1" id="sourcingFlow">
+      <!-- Gjenerohet nga content.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     PARTNERITET B2B + PSE NE
+     ================================================================ -->
+<section class="section" id="pse" data-station="Pse ne">
+  <div class="section__inner">
+    <div class="split u-mb-split">
+      <div class="surface">
+        <p class="eyebrow">Partneritet B2B</p>
+        <h2 class="section__title">Furnizim që përsëritet, pa u rifilluar çdo herë.</h2>
+        <p class="section__lede">
+          Për klientët që furnizohen rregullisht, marrëdhënia ndërtohet mbi një listë
+          të dakorduar dhe një kontakt të vetëm — kështu çdo porosi e radhës është
+          më e shpejtë se e para.
+        </p>
+      </div>
+
+      <div class="panelcard surface" data-delay="2">
+        <h3 class="panelcard__title">Si duket bashkëpunimi</h3>
+        <p class="panelcard__note">Kushtet konkrete dakordohen bashkë me ju.</p>
+        <ul class="marks">
+          <li>Furnizim periodik</li>
+          <li>Oferta sipas volumit</li>
+          <li>Koordinim me projektin</li>
+          <li>Zgjidhje sipas kërkesës</li>
+          <li>Një pikë kontakti</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section__head section__head--wide surface">
+      <p class="eyebrow">Pse Zone Trading &amp; Distribution</p>
+      <h2 class="section__title">Çfarë fitoni duke punuar me ne.</h2>
+    </div>
+
+    <div class="reasons surface" data-delay="1" id="reasons">
+      <!-- Gjenerohet nga content.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SI FUNKSIONON
+     ================================================================ -->
+<section class="section section--surface" id="si-funksionon" data-station="Si funksionon">
+  <div class="section__inner">
+    <div class="section__head surface">
+      <p class="eyebrow">Si funksionon</p>
+      <h2 class="section__title">Tetë hapa, nga kërkesa te mbështetja pas furnizimit.</h2>
+    </div>
+
+    <ol class="howlist surface" data-delay="1" id="howList">
+      <!-- Gjenerohet nga content.js -->
+    </ol>
+  </div>
+</section>
+
+<div class="transit" aria-hidden="true">
+  <span class="transit__rule"></span>
+  <span class="transit__packet"></span>
+  <span class="transit__packet"></span>
+  <span class="transit__packet"></span>
+</div>
+
+<!-- ================================================================
+     KËRKO OFERTË
+     ================================================================ -->
+<section class="section" id="oferta" data-station="Kërko ofertë">
+  <div class="section__inner">
+    <div class="section__head surface">
+      <p class="eyebrow">Kërko ofertë</p>
+      <h2 class="section__title">Dërgoni kërkesën, ne kthehemi me ofertë.</h2>
+      <p class="section__lede">
+        Zgjidhni çfarë ju nevojitet dhe shkruani shkurt kërkesën. Nëse keni një listë
+        pajisjesh ose specifikim teknik, mund ta dërgoni bashkë me kërkesën.
+      </p>
+    </div>
+
+    <div class="quote surface" data-delay="1">
+      <form id="quoteForm" novalidate>
+        <p class="field-label" id="selectsLabel">Çfarë ju nevojitet <span>*</span></p>
+        <div class="selects" id="quoteSelects" role="group" aria-labelledby="selectsLabel">
+          <!-- Zgjedhjet gjenerohen nga content.js -->
+        </div>
+        <span class="field-error" id="errKategori"></span>
+
+        <div class="grid2">
+          <div class="field-row">
+            <label class="field-label" for="qName">Emri dhe mbiemri <span>*</span></label>
+            <input class="input" id="qName" name="name" type="text" autocomplete="name" placeholder="p.sh. EMRI MBIEMRI">
+            <span class="field-error" id="errName"></span>
+          </div>
+
+          <div class="field-row">
+            <label class="field-label" for="qCompany">Kompania</label>
+            <input class="input" id="qCompany" name="company" type="text" autocomplete="organization" placeholder="Emri i kompanisë, nëse aplikohet">
+          </div>
+
+          <div class="field-row">
+            <label class="field-label" for="qEmail">Email</label>
+            <input class="input" id="qEmail" name="email" type="email" autocomplete="email" placeholder="emri@kompania.com">
+            <span class="field-error" id="errEmail"></span>
+          </div>
+
+          <div class="field-row">
+            <label class="field-label" for="qPhone">Telefoni</label>
+            <input class="input" id="qPhone" name="phone" type="tel" autocomplete="tel" placeholder="+383 4X XXX XXX">
+            <span class="field-error" id="errPhone"></span>
+          </div>
+
+          <div class="field-row">
+            <label class="field-label" for="qClient">Lloji i klientit</label>
+            <select class="selectbox" id="qClient" name="client"></select>
+          </div>
+
+          <div class="field-row">
+            <label class="field-label" for="qVolume">Vëllimi i furnizimit</label>
+            <select class="selectbox" id="qVolume" name="volume"></select>
+          </div>
+        </div>
+
+        <div class="field-row u-mb-lede">
+          <label class="field-label" for="qMessage">Kërkesa juaj <span>*</span></label>
+          <textarea class="textarea" id="qMessage" name="message"
+            placeholder="Shkruani produktet, sasitë dhe afatin që keni parasysh. Nëse keni listë ose specifikim teknik, përmendeni këtu — e bashkëngjitni te email-i që hapet."></textarea>
+          <span class="field-error" id="errMessage"></span>
+        </div>
+
+        <div class="quote__actions">
+          <button class="btn btn--primary" type="submit">
+            <span class="btn__sweep" aria-hidden="true"></span>
+            Kërko ofertë
+          </button>
+          <button class="btn btn--secondary" type="button" id="sendList">
+            <span class="btn__sweep" aria-hidden="true"></span>
+            Dërgo listën e pajisjeve
+          </button>
+        </div>
+
+        <div class="quote__done" id="quoteDone" hidden></div>
+
+        <p class="quote__note">
+          Kërkesa dërgohet përmes programit tuaj të email-it — nuk ruhet asnjë e dhënë në këtë faqe.
+          Nëse preferoni, telefononi drejtpërdrejt në
+          <a href="tel:CALL_PHONE_DIGITS" id="quotePhone">—</a>
+          ose na shkruani në
+          <a href="mailto:EMAIL_ADDRESS" id="quoteEmail">—</a>.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     FOOTER
+     ================================================================ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <span class="wordmark wordmark--small">
+        ZONE<span class="wordmark__node" aria-hidden="true"></span><span class="wordmark__sub">TRADING &amp; DISTRIBUTION</span>
+      </span>
+      <p class="footer__note">
+        Tregti me shumicë dhe pakicë, distribuim dhe logjistikë për biznese,
+        projekte dhe klientë individualë.
+      </p>
+    </div>
+
+    <div>
+      <p class="footer__head">Kategoritë</p>
+      <ul class="footer__list" id="footerCategories"></ul>
+    </div>
+
+    <div>
+      <p class="footer__head">Kontakti</p>
+      <ul class="footer__list">
+        <li><a class="footer__contact" href="tel:CALL_PHONE_DIGITS" id="footerPhone">—</a></li>
+        <li><a href="mailto:EMAIL_ADDRESS" id="footerEmail">—</a></li>
+        <li><span id="footerCity">—</span></li>
+        <li><a href="#oferta">Kërko ofertë</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>ZONE GROUP · Trading &amp; Distribution</span>
+    <span id="footerUpdated">—</span>
+  </div>
+</footer>
+
+<!-- Paneli i detajeve për kategoritë -->
+<div class="detail" id="detail" hidden>
+  <div class="detail__backdrop" data-close></div>
+  <div class="detail__panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <button class="detail__close" type="button" data-close aria-label="Mbyll">&times;</button>
+    <div class="detail__scroll" id="detailBody"></div>
+  </div>
+</div>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
