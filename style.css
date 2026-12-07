@@ -1644,8 +1644,10 @@ img { display: block; max-width: 100%; }
 
 .textarea { min-height: 132px; resize: vertical; line-height: 1.6; }
 
+/* Form hints: muted but readable (5:1 on the field), same treatment
+   on every Zone Group form. */
 .input::placeholder,
-.textarea::placeholder { color: var(--text-faint); }
+.textarea::placeholder { color: #828384; opacity: 1; }
 
 .input:focus,
 .textarea:focus,
