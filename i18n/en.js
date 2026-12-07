@@ -159,9 +159,7 @@ window.ZGI18N && ZGI18N.add({
     "Zgjidhni çfarë ju nevojitet dhe shkruani shkurt kërkesën. Nëse keni një listë pajisjesh ose specifikim teknik, mund ta dërgoni bashkë me kërkesën.": "Select what you need and briefly describe your request. If you have an equipment list or technical specification, you can send it along with the request.",
     "Çfarë ju nevojitet": "What you need",
     "Emri dhe mbiemri": "Full name",
-    "p.sh. EMRI MBIEMRI": "e.g. FULL NAME",
     "Kompania": "Company",
-    "Emri i kompanisë, nëse aplikohet": "Company name, if applicable",
     "emri@kompania.com": "name@company.com",
     "Telefoni": "Phone",
     "Lloji i klientit": "Customer type",
@@ -340,5 +338,15 @@ window.ZGI18N && ZGI18N.add({
     "— Dërguar nga faqja e Zone Trading & Distribution": "— Sent from the Zone Trading & Distribution website",
     "Listë pajisjesh —": "Equipment list —",
     "Kërkesë për ofertë —": "Quote request —"
+  },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name",
+      "Emri i kompanisë": "Company name",
+      "emri@kompania.com": "name@company.com"
+    }
   }
 });
