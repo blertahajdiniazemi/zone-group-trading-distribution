@@ -9,6 +9,9 @@
    ===================================================================== */
 (function () {
   "use strict";
+  /* ZONE GROUP i18n: Albanian text -> visitor's language (zg/zg-i18n.js) */
+  var zgT = (window.ZGI18N && window.ZGI18N.t) || function (s) { return s; };
+
 
   var CFG = window.ZONE_CONFIG || {};
   var DISPLAY_PHONE = CFG.DISPLAY_PHONE || "";
@@ -22,10 +25,11 @@
 
   /* A category maps onto one of the choices in the quote form. Where the
      wording differs, it is bridged here rather than in your content file. */
-  var QUOTE_MAP = {
-    "Aksesorë & komponentë": "Furnizim me shumicë",
-    "Furnizim projektesh":   "Furnizim projekti"
-  };
+  /* ZONE GROUP i18n: keys and values follow the visitor's language, so the
+     bridge works the same way on the English version of the page. */
+  var QUOTE_MAP = {};
+  QUOTE_MAP[zgT("Aksesorë & komponentë")] = zgT("Furnizim me shumicë");
+  QUOTE_MAP[zgT("Furnizim projektesh")]   = zgT("Furnizim projekti");
 
   /* Segment names drive the badge colour. Kept as a lookup so adding a
      segment is a one-line change, not a hunt through the CSS. */
@@ -99,7 +103,7 @@
     setText("heroCount", pad2(categories.length));
     setText("heroCity", (CFG.CITY || "") + ", " + (CFG.COUNTRY || ""));
     setText("footerCity", (CFG.CITY || "") + ", " + (CFG.COUNTRY || ""));
-    setText("footerUpdated", "Përditësuar: " + (CFG.LAST_UPDATED || "—"));
+    setText("footerUpdated", zgT("Përditësuar: ") + (CFG.LAST_UPDATED || "—"));
   }
 
   /* -----------------------------------------------------------------
@@ -495,7 +499,7 @@
     var links = document.querySelectorAll("[data-preselect]");
     for (var i = 0; i < links.length; i++) {
       links[i].addEventListener("click", function () {
-        selectByValue(this.getAttribute("data-preselect"));
+        selectByValue(zgT(this.getAttribute("data-preselect")));
       });
     }
   }
@@ -570,29 +574,29 @@
 
   function compose(withList) {
     var lines = [];
-    lines.push("KËRKESË PËR OFERTË");
+    lines.push(zgT("KËRKESË PËR OFERTË"));
     lines.push("");
-    lines.push("Kategoritë: " + chosen.join(", "));
+    lines.push(zgT("Kategoritë: ") + chosen.join(", "));
     lines.push("");
-    lines.push("Emri: " + val("qName"));
-    if (val("qCompany")) lines.push("Kompania: " + val("qCompany"));
-    if (val("qEmail"))   lines.push("Email: " + val("qEmail"));
-    if (val("qPhone"))   lines.push("Telefoni: " + val("qPhone"));
-    lines.push("Lloji i klientit: " + val("qClient"));
-    lines.push("Vëllimi: " + val("qVolume"));
+    lines.push(zgT("Emri: ") + val("qName"));
+    if (val("qCompany")) lines.push(zgT("Kompania: ") + val("qCompany"));
+    if (val("qEmail"))   lines.push(zgT("Email: ") + val("qEmail"));
+    if (val("qPhone"))   lines.push(zgT("Telefoni: ") + val("qPhone"));
+    lines.push(zgT("Lloji i klientit: ") + val("qClient"));
+    lines.push(zgT("Vëllimi: ") + val("qVolume"));
     lines.push("");
     if (val("qMessage")) {
-      lines.push("Kërkesa:");
+      lines.push(zgT("Kërkesa:"));
       lines.push(val("qMessage"));
       lines.push("");
     }
     if (withList) {
-      lines.push("Lista e pajisjeve është bashkëngjitur këtij mesazhi.");
+      lines.push(zgT("Lista e pajisjeve është bashkëngjitur këtij mesazhi."));
       lines.push("");
     }
-    lines.push("— Dërguar nga faqja e Zone Trading & Distribution");
+    lines.push(zgT("— Dërguar nga faqja e Zone Trading & Distribution"));
 
-    var subject = (withList ? "Listë pajisjesh — " : "Kërkesë për ofertë — ") + chosen.join(", ");
+    var subject = (withList ? zgT("Listë pajisjesh — ") : zgT("Kërkesë për ofertë — ")) + chosen.join(", ");
     return "mailto:" + EMAIL +
       "?subject=" + encodeURIComponent(subject) +
       "&body=" + encodeURIComponent(lines.join("\n"));
